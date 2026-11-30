@@ -11,6 +11,18 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>mi-portafolio</title>
+    <script>
+      const prefersDark = matchMedia('(prefers-color-scheme: dark)').matches
+      let savedTheme = null
+      try {
+        savedTheme = localStorage.getItem('theme')
+      } catch {
+        // Sin acceso a localStorage: se sigue al sistema
+      }
+      if (savedTheme === 'dark' || (savedTheme !== 'light' && prefersDark)) {
+        document.documentElement.classList.add('dark')
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
