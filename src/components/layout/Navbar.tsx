@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { navLinks } from '../../data/navigation'
+import ThemeToggle from '../ui/ThemeToggle'
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -27,40 +28,44 @@ function Navbar() {
             isleni ro
           </a>
 
-          <ul className="hidden items-center gap-8 md:flex">
-            {navLinks.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  className="rounded-sm font-mono text-label text-ink-muted uppercase focus-ring hover:text-ink"
-                >
-                  {link.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+          <div className="flex items-center gap-3 md:gap-8">
+            <ul className="hidden items-center gap-8 md:flex">
+              {navLinks.map((link) => (
+                <li key={link.href}>
+                  <a
+                    href={link.href}
+                    className="rounded-sm font-mono text-label text-ink-muted uppercase focus-ring hover:text-ink"
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
 
-          <button
-            ref={buttonRef}
-            type="button"
-            aria-label="Menú"
-            aria-expanded={isOpen}
-            aria-controls="mobile-menu"
-            onClick={() => setIsOpen((open) => !open)}
-            className="flex h-11 w-11 items-center justify-center rounded-sm border border-line-strong text-ink focus-ring md:hidden"
-          >
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              className="h-6 w-6"
+            <ThemeToggle />
+
+            <button
+              ref={buttonRef}
+              type="button"
+              aria-label="Menú"
+              aria-expanded={isOpen}
+              aria-controls="mobile-menu"
+              onClick={() => setIsOpen((open) => !open)}
+              className="flex h-11 w-11 items-center justify-center rounded-sm border border-line-strong text-ink focus-ring md:hidden"
             >
-              {isOpen ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
-            </svg>
-          </button>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                className="h-6 w-6"
+              >
+                {isOpen ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
+              </svg>
+            </button>
+          </div>
         </div>
 
         <div id="mobile-menu" hidden={!isOpen} className="border-t border-line md:hidden">
