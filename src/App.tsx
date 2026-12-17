@@ -9,8 +9,14 @@ import Skills from './components/sections/Skills'
 function App() {
   return (
     <>
+      <a
+        href="#main"
+        className="sr-only rounded-sm bg-accent font-medium text-on-accent focus-ring focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-60 focus:px-4 focus:py-3"
+      >
+        Saltar al contenido
+      </a>
       <Navbar />
-      <main className="pt-16">
+      <main id="main" tabIndex={-1} className="pt-16 outline-none">
         <Hero />
         <About />
         <Skills />
