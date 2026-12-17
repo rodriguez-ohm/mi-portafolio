@@ -46,7 +46,14 @@ function Skills() {
                 <tr key={skill.name} className="border-t border-line">
                   <td className="py-3 pr-4 align-top font-medium">
                     <span className="flex items-center gap-3">
-                      <span aria-hidden="true" className="size-4 shrink-0 rounded-sm bg-line" />
+                      <img
+                        src={skill.icon}
+                        alt=""
+                        width={20}
+                        height={20}
+                        loading="lazy"
+                        className="size-5 shrink-0 opacity-80 dark:invert"
+                      />
                       {skill.name}
                     </span>
                   </td>
