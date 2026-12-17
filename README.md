@@ -78,4 +78,4 @@ pull request. Los commits siguen [Conventional Commits](https://www.conventional
 ## Créditos
 
 Íconos de [Simple Icons](https://simpleicons.org) (CC0) y [Lucide](https://lucide.dev) (ISC).
-Tipografías Young Serif y Atkinson Hyperlegible, de Google Fonts.
+Tipografías Young Serif y Atkinson Hyperlegible (OFL), alojadas en el proyecto con [Fontsource](https://fontsource.org).
