@@ -14,12 +14,24 @@ function ProjectCard({ project }: ProjectCardProps) {
 
   return (
     <Card as="li">
-      <div
-        aria-hidden="true"
-        className="-mx-6 -mt-6 mb-6 flex aspect-16/10 items-center justify-center rounded-t-sm bg-line font-mono text-label text-ink-muted uppercase"
-      >
-        Captura del proyecto
-      </div>
+      {project.image ? (
+        <img
+          src={project.image.src}
+          alt={project.image.alt}
+          width={960}
+          height={600}
+          loading="lazy"
+          decoding="async"
+          className="-mx-6 -mt-6 mb-6 aspect-16/10 w-[calc(100%+3rem)] max-w-none rounded-t-sm border-b border-line object-cover object-top"
+        />
+      ) : (
+        <div
+          aria-hidden="true"
+          className="-mx-6 -mt-6 mb-6 flex aspect-16/10 items-center justify-center rounded-t-sm bg-line font-mono text-label text-ink-muted uppercase"
+        >
+          Captura del proyecto
+        </div>
+      )}
 
       <p className="font-mono text-label text-accent uppercase">{project.category}</p>
       <h3 className="mt-2 font-display text-card">{project.title}</h3>
