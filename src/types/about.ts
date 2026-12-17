@@ -1,3 +1,5 @@
+import type { Image } from './image'
+
 export interface Strength {
   name: string
   description: string
@@ -5,6 +7,7 @@ export interface Strength {
 
 export interface About {
   title: string
+  photo?: Image
   paragraphs: string[]
   strengths: Strength[]
 }
