@@ -51,7 +51,7 @@ function Navbar() {
               aria-expanded={isOpen}
               aria-controls="mobile-menu"
               onClick={() => setIsOpen((open) => !open)}
-              className="flex h-11 w-11 items-center justify-center rounded-sm border border-line-strong text-ink focus-ring md:hidden"
+              className="flex size-11 items-center justify-center rounded-sm border border-line-strong text-ink focus-ring md:hidden"
             >
               <svg
                 aria-hidden="true"
@@ -60,7 +60,7 @@ function Navbar() {
                 stroke="currentColor"
                 strokeWidth="2"
                 strokeLinecap="round"
-                className="h-6 w-6"
+                className="size-6"
               >
                 {isOpen ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
               </svg>
