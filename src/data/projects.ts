@@ -14,7 +14,7 @@ export const projects: Project[] = [
     },
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
     repoUrl: 'https://github.com/rodriguez-ohm/mi-portafolio',
-    demoUrl: 'https://mi-portafolio.vercel.app',
+    demoUrl: 'https://isleni-rodriguez.vercel.app',
   },
   {
     title: 'Calculadora de resistencias',

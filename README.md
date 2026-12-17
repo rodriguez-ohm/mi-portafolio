@@ -3,7 +3,7 @@
 Portafolio personal de una ingeniera electrónica que hoy construye interfaces web. Es una sola
 página, responsive y accesible, hecha con React, TypeScript y Tailwind CSS.
 
-**En vivo:** [mi-portafolio.vercel.app](https://mi-portafolio.vercel.app)
+**En vivo:** [isleni-rodriguez.vercel.app](https://isleni-rodriguez.vercel.app)
 
 ![Página de inicio del portafolio con el nombre Isleni Rodríguez sobre un bloque color vino](docs/screenshot.webp)
 
