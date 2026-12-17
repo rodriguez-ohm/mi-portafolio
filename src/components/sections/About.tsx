@@ -9,8 +9,8 @@ function About() {
           <img
             src={about.photo.src}
             alt={about.photo.alt}
-            width={480}
-            height={600}
+            width={640}
+            height={800}
             loading="lazy"
             decoding="async"
             className="aspect-4/5 h-auto w-full max-w-60 rounded-sm object-cover lg:col-span-3 lg:max-w-none"
