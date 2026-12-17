@@ -7,7 +7,7 @@ function Hero() {
   return (
     <section id="home" className="bg-brand text-on-brand">
       <div className="mx-auto grid min-h-[calc(100svh-8rem)] max-w-6xl content-center items-center gap-8 px-5 py-16 md:px-8 lg:grid-cols-12">
-        <div className="lg:col-span-6">
+        <div className="fade-in lg:col-span-6">
           <p className="font-mono text-label text-on-brand-muted uppercase">01 — Inicio</p>
           <h1 className="mt-6 font-display text-hero">{profile.name}</h1>
           <p className="mt-3 font-display text-section">

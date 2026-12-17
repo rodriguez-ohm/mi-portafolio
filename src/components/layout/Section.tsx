@@ -13,7 +13,7 @@ function Section({ id, number, label, title, children }: SectionProps) {
 
   return (
     <section id={id} aria-labelledby={titleId} className="py-16 lg:py-32">
-      <div className="mx-auto grid max-w-6xl gap-6 px-5 md:px-8 lg:grid-cols-12 lg:gap-8">
+      <div className="reveal mx-auto grid max-w-6xl gap-6 px-5 md:px-8 lg:grid-cols-12 lg:gap-8">
         <p className="font-mono text-label text-accent uppercase lg:col-span-3">
           {number} — {label}
         </p>
