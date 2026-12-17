@@ -1,73 +1,81 @@
-# React + TypeScript + Vite
+# Portafolio · Isleni Rodríguez
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portafolio personal de una ingeniera electrónica que hoy construye interfaces web. Es una sola
+página, responsive y accesible, hecha con React, TypeScript y Tailwind CSS.
 
-Currently, two official plugins are available:
+**En vivo:** [mi-portafolio.vercel.app](https://mi-portafolio.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![Página de inicio del portafolio con el nombre Isleni Rodríguez sobre un bloque color vino](docs/screenshot.webp)
 
-## React Compiler
+## Qué incluye
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Siete secciones:** navegación, presentación, sobre mí, habilidades, proyectos, contacto y pie de
+  página.
+- **Modo oscuro** que sigue la preferencia del sistema y recuerda la elección entre visitas, sin
+  parpadeo al cargar.
+- **Accesibilidad (WCAG AA):** HTML semántico, enlace para saltar al contenido, navegación completa
+  con teclado, foco visible y contraste revisado en ambos modos.
+- **Contenido separado de los componentes:** textos, proyectos y habilidades viven en `src/data/`,
+  así que el portafolio se actualiza sin tocar la interfaz.
+- **SEO y redes:** título, meta descripción, etiquetas Open Graph e imagen para compartir el enlace.
+- **Animaciones sutiles** que se desactivan si la persona prefiere reducir el movimiento.
 
-## Expanding the ESLint configuration
+## Tecnologías
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+| Tecnología        | Para qué se usa                               |
+| ----------------- | --------------------------------------------- |
+| React             | Interfaz con componentes reutilizables        |
+| TypeScript        | Tipado estricto, sin `any`                    |
+| Vite              | Servidor de desarrollo y build                |
+| Tailwind CSS      | Estilos a partir de un sistema de diseño      |
+| ESLint y Prettier | Calidad y formato automático del código       |
+| Figma             | Bocetos y sistema de diseño (`docs/`)         |
+| Vercel            | Despliegue continuo: cada merge a `main` sale |
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Cómo ejecutarlo
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Necesitas [Node.js](https://nodejs.org) 22 o superior.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/rodriguez-ohm/mi-portafolio.git
+cd mi-portafolio
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+| Comando          | Qué hace                                           |
+| ---------------- | -------------------------------------------------- |
+| `npm run dev`    | Abre el sitio en local con recarga automática      |
+| `npm run build`  | Revisa los tipos y genera la versión de producción |
+| `npm run lint`   | Busca errores y malas prácticas con ESLint         |
+| `npm run format` | Da formato a todo el código con Prettier           |
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Estructura
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+mi-portafolio/
+├── docs/                # brief, sistema de diseño y maquetas
+├── public/              # favicon, CV, íconos, capturas e imagen Open Graph
+├── src/
+│   ├── components/
+│   │   ├── layout/      # Navbar, Footer, Section
+│   │   ├── sections/    # Hero, About, Skills, Projects, Contact
+│   │   └── ui/          # Button, Card, Tag, ThemeToggle
+│   ├── data/            # contenido del sitio
+│   ├── hooks/           # useTheme (modo oscuro)
+│   ├── types/           # interfaces de TypeScript
+│   ├── App.tsx          # une todas las secciones
+│   ├── main.tsx         # punto de entrada
+│   └── index.css        # Tailwind, colores y estilos globales
+└── index.html           # metadatos SEO y script del modo oscuro
+```
+
+## Forma de trabajo
+
+Cada tarea es un issue del tablero Kanban, se desarrolla en su propia rama y entra a `main` con un
+pull request. Los commits siguen [Conventional Commits](https://www.conventionalcommits.org/es/).
+
+## Créditos
+
+Íconos de [Simple Icons](https://simpleicons.org) (CC0) y [Lucide](https://lucide.dev) (ISC).
+Tipografías Young Serif y Atkinson Hyperlegible, de Google Fonts.
