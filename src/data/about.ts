@@ -8,8 +8,7 @@ export const about: About = {
     alt: 'Isleni Rodríguez sonriendo, con el mentón apoyado en la mano y una camisa café',
   },
   paragraphs: [
-    'Soy ingeniera electrónica. Durante años diseñé y depuré circuitos, donde un error mínimo cambia todo el resultado. Ese hábito de medir, probar y documentar es el que hoy aplico al desarrollo frontend.',
-    'Me interesa construir interfaces que funcionen para todas las personas: rápidas, accesibles y fáciles de mantener.',
+    'Ingeniera electrónica con conocimientos en automatización e instrumentación, que complemento con el manejo de bases de datos y herramientas de software. Trabajo de forma organizada y comprometida, cuidando la calidad de lo que hago y buscando cómo hacerlo más eficiente, lo que me lleva a aprender continuamente y a mantenerme al día con nuevas tecnologías.',
   ],
   strengths: [
     {
